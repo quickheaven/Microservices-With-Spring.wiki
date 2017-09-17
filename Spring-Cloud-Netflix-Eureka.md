@@ -1,0 +1,1 @@
+Welcome to Spring Cloud Netflix Eureka reference page!
