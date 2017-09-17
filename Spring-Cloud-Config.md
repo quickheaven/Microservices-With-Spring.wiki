@@ -1,0 +1,1 @@
+Welcome to Spring Cloud Config reference page!
